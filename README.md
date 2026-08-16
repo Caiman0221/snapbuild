@@ -1,75 +1,62 @@
-# React + TypeScript + Vite
+# Проект SnapBuild
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Лендинг платформы для создания маркетинговых материалов в рамках дизайн-системы бренда.
 
-Currently, two official plugins are available:
+## 1. Краткое описание выполненной работы
+В ходе работы была выполнена верстка и разработка интерактивного лендинга для платформы SnapBuild. Проект включает в себя сложную анимацию, адаптивную верстку, работу с динамическими состояниями (табы, аккордеоны, переключатели тарифов) и интеграцию современных UI-решений.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. Ссылка на опубликованную страницу
+Страница опубликована по адресу: [GitHub](https://github.com/Caiman0221/snapbuild)
 
-## React Compiler
+## 3. Инструкция по локальному запуску
+Для запуска проекта локально выполните следующие шаги:
+1. Клонируйте репозиторий.
+2. Убедитесь, что у вас установлен Node.js.
+3. Установите зависимости:
+   ```bash
+   npm install
+   ```
+4. Запустите проект в режиме разработки:
+   ```bash
+   npm run dev
+   ```
+5. Откройте в браузере адрес, указанный в терминале (обычно `http://localhost:5173`).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 4. Использованный стек
+- **React 19** — библиотека для построения интерфейса.
+- **TypeScript** — для типизации кода.
+- **Vite** — инструмент сборки.
+- **Sass (SCSS)** — препроцессор для стилизации.
+- **Intersection Observer API** — для анимаций при скролле.
 
-## Expanding the ESLint configuration
+## 5. Перечень пяти добавленных секций
+1. **Pricing** — секция с тарифами и переключателем (Monthly/Yearly).
+2. **Scenarios** — описание сценариев использования платформы.
+3. **Testimonials** — отзывы клиентов с карточками.
+4. **Integrations** — блок с интеграциями (логотипы сервисов).
+5. **ContactForm** — форма обратной связи.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 6. Как анализировалась стилистика исходного сайта
+Анализ проводился путем детального изучения исходных CSS-файлов и DOM-структуры оригинала. Были выявлены ключевые переменные (цвета, отступы, шрифты), специфические анимации (marquee, reveal) и логика работы интерактивных элементов (автоматическое переключение табов в "Use Cases"). Стили воспроизводились максимально близко к оригиналу с использованием SCSS-миксинов и переменных.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 7. Какие части исходной страницы удалось воспроизвести
+- Общая структура и сетка сайта.
+- Сложный блок "Use Cases" с автоплеем, прогресс-барами и свайпами на мобильных устройствах.
+- Анимированный бегущий ряд логотипов (Marquee).
+- Липкое меню (Sticky header) с изменением состояния при прокрутке.
+- Модальное окно (Lightbox) для просмотра изображений на мобильных устройствах.
+- Интерактивный Roadmap.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 8. Что не удалось реализовать и почему
+- **Сложные шейдерные анимации фона** (если они были в оригинале в виде WebGL) — в текущей версии использованы статические фоны или CSS-анимации для оптимизации производительности и скорости разработки.
+- **Полноценная серверная отправка формы** — форма в `ContactForm` работает на клиенте, так как для реальной отправки требуется настроенный бэкенд.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 9. Что бы вы улучшили при наличии дополнительного времени
+- Добавил бы более глубокое тестирование компонентов (Unit-тесты и E2E).
+- Оптимизировал бы загрузку изображений через современные форматы (avif) и lazy loading.
+- Внедрил бы микро-взаимодействия (micro-interactions) для кнопок и ссылок.
+- Добавил бы темную тему (Dark Mode), если она предусмотрена брендбуком.
 
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+## 10. Какие AI-инструменты использовались и для каких задач
+- **Junie (Gemini)** — использовался для генерации структуры README, анализа исходного кода, написания компонентов React и стилей SCSS, а также для отладки логики переключения табов и анимаций.
+- **Claude** — могли использоваться на этапе проектирования структуры компонентов и генерации текстового контента.
