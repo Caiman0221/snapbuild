@@ -1165,3 +1165,27 @@
     margin-top: 52px;
   }
 }
+
+@media (min-width: 1440px) and (max-width: 2559.98px) {
+  #use-cases .dds-tabs-media {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    border-radius: 0;
+  }
+}
+
+#use-cases {
+  max-width: 100vw;
+  width: 100%;
+}
+
+#use-cases .dds-tabs-header {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+#use-cases .dds-tabs-body {
+  align-items: flex-end;
+}
