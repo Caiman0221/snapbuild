@@ -426,7 +426,7 @@ export default function App() {
         <input className="dds-main-toggle" id="dds-main-toggle" type="checkbox" aria-hidden="true"/>
         <div className="dds-main-bar">
           <a className="dds-main-logo" href="/public" aria-label="Снэпбилд" target="_self">
-            <img src="public/logos/logo-snapbuild.svg" data-cms-logo="" data-cms-image="header.logo" alt="Снэпбилд" width="153" height="22"/>
+            <img src="logos/logo-snapbuild.svg" data-cms-logo="" data-cms-image="header.logo" alt="Снэпбилд" width="153" height="22"/>
           </a>
           <nav className="dds-main-nav" aria-label="Основная навигация">
             <a className="dds-main-link" href="#process"><span>Продукт</span></a>
@@ -459,7 +459,7 @@ export default function App() {
               <a className="dds-app-preview-cta" href="https://builder.snapbuild.ru/page/019f7fde-d606-7e57-beda-3b163e5f28f3/019f7fde-df04-7ed1-b554-24792c0e689c" target="_blank" rel="noopener noreferrer"><span className="dds-app-preview-cta-text">Начать сейчас</span></a>
             </div>
             <div className="dds-app-preview-media">
-              <img className="dds-app-preview-shot" src="public/images/hero-snapbuild-2026-08-07-v2.webp" alt=""/>
+              <img className="dds-app-preview-shot" src="images/hero-snapbuild-2026-08-07-v2.webp" alt=""/>
             </div>
           </div>
         </div>
@@ -470,27 +470,27 @@ export default function App() {
         <div className="dds-marquee-track" data-marquee-built="">
           <div className="dds-marquee-content">
             <div className="dds-marquee-item dds-marquee-item-3" style={{"--logo-index": 0} as React.CSSProperties}>
-              <img src="public/logos/logo-ozon.svg" data-cms-image="logos.marquee.asset-3" data-cms-no-generate="" alt=""/>
+              <img src="logos/logo-ozon.svg" data-cms-image="logos.marquee.asset-3" data-cms-no-generate="" alt=""/>
             </div>
             <div className="dds-marquee-item dds-marquee-item-4" style={{"--logo-index": 1} as React.CSSProperties}>
-              <img src="public/logos/logo-t2.svg" data-cms-image="logos.marquee.asset-4" data-cms-no-generate="" alt=""/>
+              <img src="logos/logo-t2.svg" data-cms-image="logos.marquee.asset-4" data-cms-no-generate="" alt=""/>
             </div>
             <div className="dds-marquee-item dds-marquee-item-7" style={{"--logo-index": 2} as React.CSSProperties}>
-              <img src="public/logos/logo-avito.svg" data-cms-image="logos.marquee.asset-7" data-cms-no-generate="" alt=""/>
+              <img src="logos/logo-avito.svg" data-cms-image="logos.marquee.asset-7" data-cms-no-generate="" alt=""/>
             </div>
             <div className="dds-marquee-item dds-marquee-item-8" style={{"--logo-index": 3} as React.CSSProperties}>
-              <img src="public/logos/logo-cian.svg" data-cms-image="logos.marquee.asset-8" data-cms-no-generate="" alt=""/>
+              <img src="logos/logo-cian.svg" data-cms-image="logos.marquee.asset-8" data-cms-no-generate="" alt=""/>
             </div>
             <div className="dds-marquee-item dds-marquee-item-10" style={{"--logo-index": 4} as React.CSSProperties}>
-              <img src="public/logos/logo-lenta.svg" data-cms-image="logos.marquee.asset-10" data-cms-no-generate="" alt=""/>
+              <img src="logos/logo-lenta.svg" data-cms-image="logos.marquee.asset-10" data-cms-no-generate="" alt=""/>
             </div>
           </div>
           <div className="dds-marquee-content" aria-hidden="true">
-            <div className="dds-marquee-item dds-marquee-item-3" style={{"--logo-index": 5} as React.CSSProperties}><img src="public/logos/logo-ozon.svg" width="100%" height="100%" alt=""/></div>
-            <div className="dds-marquee-item dds-marquee-item-4" style={{"--logo-index": 6} as React.CSSProperties}><img src="public/logos/logo-t2.svg" width="100%" height="100%" alt=""/></div>
-            <div className="dds-marquee-item dds-marquee-item-7" style={{"--logo-index": 7} as React.CSSProperties}><img src="public/logos/logo-avito.svg" width="100%" height="100%" alt=""/></div>
-            <div className="dds-marquee-item dds-marquee-item-8" style={{"--logo-index": 8} as React.CSSProperties}><img src="public/logos/logo-cian.svg" width="100%" height="100%" alt=""/></div>
-            <div className="dds-marquee-item dds-marquee-item-10" style={{"--logo-index": 9} as React.CSSProperties}><img src="public/logos/logo-lenta.svg" width="100%" height="100%" alt=""/></div>
+            <div className="dds-marquee-item dds-marquee-item-3" style={{"--logo-index": 5} as React.CSSProperties}><img src="logos/logo-ozon.svg" width="100%" height="100%" alt=""/></div>
+            <div className="dds-marquee-item dds-marquee-item-4" style={{"--logo-index": 6} as React.CSSProperties}><img src="logos/logo-t2.svg" width="100%" height="100%" alt=""/></div>
+            <div className="dds-marquee-item dds-marquee-item-7" style={{"--logo-index": 7} as React.CSSProperties}><img src="logos/logo-avito.svg" width="100%" height="100%" alt=""/></div>
+            <div className="dds-marquee-item dds-marquee-item-8" style={{"--logo-index": 8} as React.CSSProperties}><img src="logos/logo-cian.svg" width="100%" height="100%" alt=""/></div>
+            <div className="dds-marquee-item dds-marquee-item-10" style={{"--logo-index": 9} as React.CSSProperties}><img src="logos/logo-lenta.svg" width="100%" height="100%" alt=""/></div>
           </div>
         </div>
       </section>
@@ -504,7 +504,7 @@ export default function App() {
 
           <ProcessCard
             number={1}
-            image={<img src="public/images/section-platform-1.webp" className="dds-steps-media dds-steps-media--1" data-cms-image="process.step1.image" alt=""/>}
+            image={<img src="images/section-platform-1.webp" className="dds-steps-media dds-steps-media--1" data-cms-image="process.step1.image" alt=""/>}
             title={<>Дизайн-система&nbsp;— ядро платформы</>}
             titleMobile={<>Дизайн-система Снэпбилд</>}
             description={<>Ваши компоненты, цвета и&nbsp;шрифты&nbsp;— единственный источник стиля</>}
@@ -515,9 +515,9 @@ export default function App() {
             number={2}
             image={
               <picture className="dds-steps-picture">
-                <source media="(max-width: 767px)" srcSet="public/images/section-platform-2-mobile.webp"/>
-                <source media="(max-width: 1023px)" srcSet="public/images/section-platform-2-tablet.webp"/>
-                <img src="public/images/section-platform-2.webp" className="dds-steps-media dds-steps-media--2" data-cms-image="process.step2.image" alt=""/>
+                <source media="(max-width: 767px)" srcSet="images/section-platform-2-mobile.webp"/>
+                <source media="(max-width: 1023px)" srcSet="images/section-platform-2-tablet.webp"/>
+                <img src="images/section-platform-2.webp" className="dds-steps-media dds-steps-media--2" data-cms-image="process.step2.image" alt=""/>
               </picture>
             }
             title={<>Гибкая конфигурация</>}
@@ -528,7 +528,7 @@ export default function App() {
 
           <ProcessCard
             number={3}
-            image={<img src="public/images/section-platform-3.webp" className="dds-steps-media dds-steps-media--3" data-cms-image="process.step3.image" alt=""/>}
+            image={<img src="images/section-platform-3.webp" className="dds-steps-media dds-steps-media--3" data-cms-image="process.step3.image" alt=""/>}
             title={<>Соответствие по&nbsp;умолчанию</>}
             titleMobile={<>Соответствие по&nbsp;умолчанию</>}
             description={<>AI&nbsp;не&nbsp;может нарушить бренд: сайты, изображения, видео, баннеры и&nbsp;презентации&nbsp;— строго по&nbsp;вашим правилам</>}
@@ -711,26 +711,26 @@ export default function App() {
               </div>
             </div>
             <div className="dds-tabs-panel">
-              <img className="dds-tabs-media dds-tabs-media--active dds-tabs-media--tab1-item1" data-media="tab1-item1" src="public/images/use-cases-tab1-item1.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab1-item2" data-media="tab1-item2" src="public/images/use-cases-tab1-item2.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab1-item3" data-media="tab1-item3" src="public/images/use-cases-tab1-item3.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab1-item4" data-media="tab1-item4" src="public/images/use-cases-tab1-item4.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab2-item1" data-media="tab2-item1" src="public/images/use-cases-tab2-item1.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab2-item2" data-media="tab2-item2" src="public/images/use-cases-tab2-item2.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab2-item3" data-media="tab2-item3" src="public/images/use-cases-tab2-item3.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab2-item4" data-media="tab2-item4" src="public/images/use-cases-tab2-item4.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab3-item1" data-media="tab3-item1" src="public/images/use-cases-tab3-item1.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab3-item2" data-media="tab3-item2" src="public/images/use-cases-tab3-item2.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab3-item3" data-media="tab3-item3" src="public/images/use-cases-tab3-item3.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab3-item4" data-media="tab3-item4" src="public/images/use-cases-tab3-item4.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab4-item1" data-media="tab4-item1" src="public/images/use-cases-tab4-item1.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab4-item2" data-media="tab4-item2" src="public/images/use-cases-tab4-item2.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab4-item3" data-media="tab4-item3" src="public/images/use-cases-tab4-item3.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab4-item4" data-media="tab4-item4" src="public/images/use-cases-tab4-item4.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab5-item1" data-media="tab5-item1" src="public/images/use-cases-tab5-item1.jpg" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab5-item2" data-media="tab5-item2" src="public/images/use-cases-tab5-item2.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab5-item3" data-media="tab5-item3" src="public/images/use-cases-tab5-item3.webp" alt="" width={2880} height={1620}/>
-              <img className="dds-tabs-media dds-tabs-media--tab5-item4" data-media="tab5-item4" src="public/images/use-cases-tab5-item4.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--active dds-tabs-media--tab1-item1" data-media="tab1-item1" src="images/use-cases-tab1-item1.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab1-item2" data-media="tab1-item2" src="images/use-cases-tab1-item2.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab1-item3" data-media="tab1-item3" src="images/use-cases-tab1-item3.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab1-item4" data-media="tab1-item4" src="images/use-cases-tab1-item4.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab2-item1" data-media="tab2-item1" src="images/use-cases-tab2-item1.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab2-item2" data-media="tab2-item2" src="images/use-cases-tab2-item2.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab2-item3" data-media="tab2-item3" src="images/use-cases-tab2-item3.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab2-item4" data-media="tab2-item4" src="images/use-cases-tab2-item4.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab3-item1" data-media="tab3-item1" src="images/use-cases-tab3-item1.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab3-item2" data-media="tab3-item2" src="images/use-cases-tab3-item2.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab3-item3" data-media="tab3-item3" src="images/use-cases-tab3-item3.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab3-item4" data-media="tab3-item4" src="images/use-cases-tab3-item4.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab4-item1" data-media="tab4-item1" src="images/use-cases-tab4-item1.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab4-item2" data-media="tab4-item2" src="images/use-cases-tab4-item2.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab4-item3" data-media="tab4-item3" src="images/use-cases-tab4-item3.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab4-item4" data-media="tab4-item4" src="images/use-cases-tab4-item4.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab5-item1" data-media="tab5-item1" src="images/use-cases-tab5-item1.jpg" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab5-item2" data-media="tab5-item2" src="images/use-cases-tab5-item2.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab5-item3" data-media="tab5-item3" src="images/use-cases-tab5-item3.webp" alt="" width={2880} height={1620}/>
+              <img className="dds-tabs-media dds-tabs-media--tab5-item4" data-media="tab5-item4" src="images/use-cases-tab5-item4.webp" alt="" width={2880} height={1620}/>
             </div>
           </div>
         </div>
@@ -788,11 +788,11 @@ export default function App() {
             <div className="sds-compare-row" role="row">
               <div className="sds-compare-cell sds-compare-cell--label"><span data-cms-key="compare.r3.label">Визуальный редактор</span></div>
               <div className="sds-compare-cell">
-                <span className="sds-check"><img src="public/icons/icon-confirm.svg" data-cms-image="compare.r3.check-1" data-cms-no-generate="" alt="" width="100%" height="100%"/></span>
+                <span className="sds-check"><img src="icons/icon-confirm.svg" data-cms-image="compare.r3.check-1" data-cms-no-generate="" alt="" width="100%" height="100%"/></span>
                 <span data-cms-key="compare.r3.brand">+ ИИ</span>
               </div>
               <div className="sds-compare-cell"><span data-cms-key="compare.r3.c1">—</span></div>
-              <div className="sds-compare-cell"><span className="sds-check"><img src="public/icons/icon-confirm.svg" alt="" width="100%" height="100%"/></span><span data-cms-key="compare.r3.c2"></span></div>
+              <div className="sds-compare-cell"><span className="sds-check"><img src="icons/icon-confirm.svg" alt="" width="100%" height="100%"/></span><span data-cms-key="compare.r3.c2"></span></div>
               <div className="sds-compare-cell">
                 <span data-cms-key="compare.r3.c3">—</span>
               </div>
@@ -821,8 +821,8 @@ export default function App() {
             number={0}
             image={
               <picture className="dds-why-safe-image">
-                <source media="(max-width: 767px)" srcSet="public/images/security-approved-models-mobile.jpg"/>
-                <img src="public/images/security-approved-models.webp" alt="" data-cms-image="features.why-safe.asset-1" aria-hidden="true"/>
+                <source media="(max-width: 767px)" srcSet="images/security-approved-models-mobile.jpg"/>
+                <img src="images/security-approved-models.webp" alt="" data-cms-image="features.why-safe.asset-1" aria-hidden="true"/>
               </picture>
             }
             svg={<svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9.99967 14.1665C9.99967 12.9998 10.4025 12.0137 11.208 11.2082C12.0136 10.4026 12.9997 9.99984 14.1663 9.99984C12.9997 9.99984 12.0136 9.59706 11.208 8.7915C10.4025 7.98595 9.99967 6.99984 9.99967 5.83317C9.99967 6.99984 9.5969 7.98595 8.79134 8.7915C7.98579 9.59706 6.99967 9.99984 5.83301 9.99984C6.99967 9.99984 7.98579 10.4026 8.79134 11.2082C9.5969 12.0137 9.99967 12.9998 9.99967 14.1665ZM9.99967 18.2498C9.90245 18.2498 9.81217 18.2429 9.72884 18.229C9.64551 18.2151 9.56217 18.1943 9.47884 18.1665C7.60384 17.5415 6.11079 16.3853 4.99967 14.6978C3.88856 13.0103 3.33301 11.1943 3.33301 9.24984V5.31234C3.33301 4.96511 3.4337 4.65261 3.63509 4.37484C3.83648 4.09706 4.0969 3.89567 4.41634 3.77067L9.41634 1.89567C9.61079 1.82623 9.80523 1.7915 9.99967 1.7915C10.1941 1.7915 10.3886 1.82623 10.583 1.89567L15.583 3.77067C15.9025 3.89567 16.1629 4.09706 16.3643 4.37484C16.5656 4.65261 16.6663 4.96511 16.6663 5.31234V9.24984C16.6663 11.1943 16.1108 13.0103 14.9997 14.6978C13.8886 16.3853 12.3955 17.5415 10.5205 18.1665C10.4372 18.1943 10.3538 18.2151 10.2705 18.229C10.1872 18.2429 10.0969 18.2498 9.99967 18.2498ZM9.99967 16.5832C11.4441 16.1248 12.6386 15.2082 13.583 13.8332C14.5275 12.4582 14.9997 10.9304 14.9997 9.24984V5.31234L9.99967 3.43734L4.99967 5.31234V9.24984C4.99967 10.9304 5.4719 12.4582 6.41634 13.8332C7.36079 15.2082 8.55523 16.1248 9.99967 16.5832Z" fill="#000000"/></svg>}
@@ -834,8 +834,8 @@ export default function App() {
             number={0}
             image={
               <picture className="dds-why-safe-image">
-                <source media="(max-width: 767px)" srcSet="public/images/security-private-cloud-mobile.jpg"/>
-                <img src="public/images/security-private-cloud.webp" alt="" data-cms-image="features.why-safe.asset-2" aria-hidden="true"/>
+                <source media="(max-width: 767px)" srcSet="images/security-private-cloud-mobile.jpg"/>
+                <img src="images/security-private-cloud.webp" alt="" data-cms-image="features.why-safe.asset-2" aria-hidden="true"/>
               </picture>
             }
             svg={<svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5.41634 16.6666C4.15245 16.6666 3.07259 16.2291 2.17676 15.3541C1.28092 14.4791 0.833008 13.4097 0.833008 12.1458C0.833008 11.0625 1.1594 10.0972 1.81217 9.24998C2.46495 8.40276 3.31912 7.86109 4.37467 7.62498C4.7219 6.3472 5.41634 5.31248 6.45801 4.52081C7.49967 3.72915 8.68023 3.33331 9.99967 3.33331C11.6247 3.33331 13.0031 3.89929 14.1351 5.03123C15.267 6.16317 15.833 7.54165 15.833 9.16665C16.7913 9.27776 17.5865 9.69095 18.2184 10.4062C18.8504 11.1215 19.1663 11.9583 19.1663 12.9166C19.1663 13.9583 18.8018 14.8437 18.0726 15.5729C17.3434 16.3021 16.458 16.6666 15.4163 16.6666H5.41634ZM5.41634 15H15.4163C15.9997 15 16.4927 14.7986 16.8955 14.3958C17.2983 13.993 17.4997 13.5 17.4997 12.9166C17.4997 12.3333 17.2983 11.8403 16.8955 11.4375C16.4927 11.0347 15.9997 10.8333 15.4163 10.8333H14.1663V9.16665C14.1663 8.01387 13.7601 7.03123 12.9476 6.21873C12.1351 5.40623 11.1525 4.99998 9.99967 4.99998C8.8469 4.99998 7.86426 5.40623 7.05176 6.21873C6.23926 7.03123 5.83301 8.01387 5.83301 9.16665H5.41634C4.61079 9.16665 3.92329 9.45137 3.35384 10.0208C2.7844 10.5903 2.49967 11.2778 2.49967 12.0833C2.49967 12.8889 2.7844 13.5764 3.35384 14.1458C3.92329 14.7153 4.61079 15 5.41634 15Z" fill="#000000"/></svg>}
@@ -847,8 +847,8 @@ export default function App() {
             number={0}
             image={
               <picture className="dds-why-safe-image">
-                <source media="(max-width: 767px)" srcSet="public/images/security-ai-stack-mobile.jpg"/>
-                <img src="public/images/security-ai-stack.webp" alt="" data-cms-image="features.why-safe.asset-3" aria-hidden="true"/>
+                <source media="(max-width: 767px)" srcSet="images/security-ai-stack-mobile.jpg"/>
+                <img src="images/security-ai-stack.webp" alt="" data-cms-image="features.why-safe.asset-3" aria-hidden="true"/>
               </picture>
             }
             svg={<svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 11.4374C9.86111 11.4374 9.72569 11.4201 9.59375 11.3853C9.46181 11.3506 9.33333 11.2985 9.20833 11.2291L2.16667 7.39575C2.01389 7.31242 1.90625 7.20825 1.84375 7.08325C1.78125 6.95825 1.75 6.81936 1.75 6.66659C1.75 6.51381 1.78125 6.37492 1.84375 6.24992C1.90625 6.12492 2.01389 6.02075 2.16667 5.93742L9.20833 2.10409C9.33333 2.03464 9.46181 1.98256 9.59375 1.94784C9.72569 1.91311 9.86111 1.89575 10 1.89575C10.1389 1.89575 10.2743 1.91311 10.4062 1.94784C10.5382 1.98256 10.6667 2.03464 10.7917 2.10409L17.8333 5.93742C17.9861 6.02075 18.0938 6.12492 18.1562 6.24992C18.2188 6.37492 18.25 6.51381 18.25 6.66659C18.25 6.81936 18.2188 6.95825 18.1562 7.08325C18.0938 7.20825 17.9861 7.31242 17.8333 7.39575L10.7917 11.2291C10.6667 11.2985 10.5382 11.3506 10.4062 11.3853C10.2743 11.4201 10.1389 11.4374 10 11.4374ZM10 9.77075L15.6875 6.66659L10 3.56242L4.3125 6.66659L10 9.77075ZM10 13.1041L16.5417 9.54159C16.5694 9.5277 16.7014 9.49297 16.9375 9.43742C17.1736 9.43742 17.3715 9.51728 17.5312 9.677C17.691 9.83672 17.7708 10.0346 17.7708 10.2708C17.7708 10.4235 17.7361 10.5624 17.6667 10.6874C17.5972 10.8124 17.4861 10.9166 17.3333 10.9999L10.7917 14.5624C10.6667 14.6319 10.5382 14.6839 10.4062 14.7187C10.2743 14.7534 10.1389 14.7708 10 14.7708C9.86111 14.7708 9.72569 14.7534 9.59375 14.7187C9.46181 14.6839 9.33333 14.6319 9.20833 14.5624L2.66667 10.9999C2.51389 10.9166 2.40278 10.8124 2.33333 10.6874C2.26389 10.5624 2.22917 10.4235 2.22917 10.2708C2.22917 10.0346 2.30903 9.83672 2.46875 9.677C2.62847 9.51728 2.82639 9.43742 3.0625 9.43742C3.13194 9.43742 3.19792 9.44784 3.26042 9.46867C3.32292 9.4895 3.38889 9.51381 3.45833 9.54159L10 13.1041ZM10 16.4374L16.5417 12.8749C16.5694 12.861 16.7014 12.8263 16.9375 12.7708C17.1736 12.7708 17.3715 12.8506 17.5312 13.0103C17.691 13.1701 17.7708 13.368 17.7708 13.6041C17.7708 13.7569 17.7361 13.8958 17.6667 14.0208C17.5972 14.1458 17.4861 14.2499 17.3333 14.3333L10.7917 17.8958C10.6667 17.9652 10.5382 18.0173 10.4062 18.052C10.2743 18.0867 10.1389 18.1041 10 18.1041C9.86111 18.1041 9.72569 18.0867 9.59375 18.052C9.46181 18.0173 9.33333 17.9652 9.20833 17.8958L2.66667 14.3333C2.51389 14.2499 2.40278 14.1458 2.33333 14.0208C2.26389 13.8958 2.22917 13.7569 2.22917 13.6041C2.22917 13.368 2.30903 13.1701 2.46875 13.0103C2.62847 12.8506 2.82639 12.7708 3.0625 12.7708C3.13194 12.7708 3.19792 12.7812 3.26042 12.802C3.32292 12.8228 3.38889 12.8471 3.45833 12.8749L10 16.4374Z" fill="#000000"/></svg>}
@@ -1030,9 +1030,9 @@ export default function App() {
 
       <section className="cta dds-cta dds-launch" data-cms-section="cta.launch" data-section-id="019f8703-47cb-76d5-a38e-b7781f231618" data-template-id="446caefe-0e6d-4699-bc97-768d73d57176" data-section-type="cta" data-section-name="&#1055;&#1088;&#1080;&#1079;&#1099;&#1074; &#1082; &#1076;&#1077;&#1081;&#1089;&#1090;&#1074;&#1080;&#1102; &mdash; &#1047;&#1072;&#1087;&#1091;&#1089;&#1082;" id="cta">
         <div className="dds-launch-dust" aria-hidden="true">
-          <img className="dds-launch-dust--d" src="public/images/c3714c375a04149c.webp" data-cms-image="cta.launch.dust-d" data-cms-no-generate="" alt=""/>
-          <img className="dds-launch-dust--t" src="public/images/f38670cf14e4b7dd.webp" data-cms-image="cta.launch.dust-t" data-cms-no-generate="" alt=""/>
-          <img className="dds-launch-dust--m" src="public/images/a4285c4b0717be2b.webp" data-cms-image="cta.launch.dust-m" data-cms-no-generate="" alt=""/>
+          <img className="dds-launch-dust--d" src="images/c3714c375a04149c.webp" data-cms-image="cta.launch.dust-d" data-cms-no-generate="" alt=""/>
+          <img className="dds-launch-dust--t" src="images/f38670cf14e4b7dd.webp" data-cms-image="cta.launch.dust-t" data-cms-no-generate="" alt=""/>
+          <img className="dds-launch-dust--m" src="images/a4285c4b0717be2b.webp" data-cms-image="cta.launch.dust-m" data-cms-no-generate="" alt=""/>
         </div>
         <div className="dds-launch-shine" aria-hidden="true"></div>
         <div className="dds-launch-content">
@@ -1050,7 +1050,7 @@ export default function App() {
         <div className="dds-footer-top">
           <div className="dds-footer-brand">
             <a className="dds-footer-logo" href="/public" aria-label="Снэпбилд">
-              <img src="public/logos/logo-snapbuild.svg" data-cms-logo="" data-cms-image="footer.logo" data-cms-no-generate="" alt="Снэпбилд"/>
+              <img src="logos/logo-snapbuild.svg" data-cms-logo="" data-cms-image="footer.logo" data-cms-no-generate="" alt="Снэпбилд"/>
             </a>
             <p className="dds-footer-tagline" data-cms-key="footer.tagline">Платформа, где все создается в рамках вашего бренда и дизайн-системы</p>
           </div>
@@ -1159,7 +1159,7 @@ function FAQcard({number, question, answer}: FAQcardProps) {
       <input type="checkbox" id={`dds-faq-${number}`} className="dds-accordion-state" data-cms-interaction-control=""/>
       <label className="dds-accordion-head" htmlFor={`dds-faq-${number}`}>
         <p className="dds-accordion-question" data-cms-key={`faq.q${number}`}>{question}</p>
-        <span className="dds-accordion-icon"><img src="public/icons/icon-plus.webp" data-cms-image={`faq.accordion.asset-${number}`} data-cms-no-generate="" alt=""/></span>
+        <span className="dds-accordion-icon"><img src="icons/icon-plus.webp" data-cms-image={`faq.accordion.asset-${number}`} data-cms-no-generate="" alt=""/></span>
       </label>
       <div className="dds-accordion-panel">
         <p className="dds-accordion-answer" data-cms-key={`faq.a${number}`}>{answer}</p>
