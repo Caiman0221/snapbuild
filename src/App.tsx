@@ -5,6 +5,11 @@ import './styles/overrides.scss'
 import './styles/own-overrides.scss'
 import * as React from "react";
 import {useEffect} from "react";
+import Pricing from "./Components/Pricing";
+import Scenarios from "./Components/Scenarios";
+import Testimonials from "./Components/Testimonials";
+import Integrations from "./Components/Integrations";
+import ContactForm from "./Components/ContactForm";
 
 export default function App() {
   useEffect(() => {
@@ -50,7 +55,7 @@ export default function App() {
 
   useEffect(() => {
     // 3. Section Reveal
-    const targets = document.querySelectorAll("#hero, #logos, #process, #use-cases, #features, #compare, #roadmap, #faq, #cta, #footer");
+    const targets = document.querySelectorAll("#hero, #logos, #process, #pricing, #use-cases, #scenarios, #compare, #testimonials, #features, #integrations, #roadmap, #faq, #contact, #cta, #footer");
     if (!targets.length) return;
     if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     if (!("IntersectionObserver" in window)) return;
@@ -533,6 +538,8 @@ export default function App() {
         </div>
       </section>
 
+      <Pricing />
+
       <section className="use-cases dds-use-cases dds-tabs" data-cms-section="use-cases.tabs" data-section-id="019f8703-47cb-7689-a38e-b7781d811c91" data-template-id="ad505775-7616-5cfe-b331-f54469d638ec" id="use-cases">
         <input type="radio" name="uc-tabs" id="uc-tab-1" className="dds-tabs-radio" checked/>
         <input type="radio" name="uc-tabs" id="uc-tab-2" className="dds-tabs-radio"/>
@@ -729,6 +736,8 @@ export default function App() {
         </div>
       </section>
 
+      <Scenarios />
+
       <section className="compare dds-compare dds-benefit" data-cms-section="compare.benefit" data-section-id="019f8703-47cb-76a5-a38e-b7781e1d2734" data-template-id="23fe54bb-2b2b-4d84-bc1b-cd8d93a127ea" data-section-type="compare" data-section-name="&#1057;&#1088;&#1072;&#1074;&#1085;&#1077;&#1085;&#1080;&#1077; &mdash; &#1055;&#1088;&#1077;&#1080;&#1084;&#1091;&#1097;&#1077;&#1089;&#1090;&#1074;&#1072;" id="compare">
         <header className="dds-benefit-header">
           <h2 className="dds-benefit-title" data-cms-key="compare.title">Почему команды выбирают Снэпбилд</h2>
@@ -802,6 +811,8 @@ export default function App() {
         </div>
       </section>
 
+      <Testimonials />
+
       <section className="features dds-why-safe" data-cms-section="features.why-safe" data-section-id="019f8703-47cb-7695-a38e-b7781d900968" data-template-id="8a8f2914-d500-5af5-b0ba-da908818f412" id="features">
         <h2 className="dds-why-safe-section-title">Безопасность без компромиссов</h2>
         <div className="dds-why-safe-points">
@@ -847,6 +858,8 @@ export default function App() {
 
         </div>
       </section>
+
+      <Integrations />
 
       <section className="roadmap dds-rmap" data-cms-section="roadmap.platform" data-section-id="019f8703-47cb-76b5-a38e-b7781e65d44b" data-template-id="3e95b975-11d0-4fdb-8edb-7d1c7073bd94" id="roadmap">
         <header className="dds-rmap-header">
@@ -1012,6 +1025,8 @@ export default function App() {
           </div>
         </div>
       </section>
+
+      <ContactForm />
 
       <section className="cta dds-cta dds-launch" data-cms-section="cta.launch" data-section-id="019f8703-47cb-76d5-a38e-b7781f231618" data-template-id="446caefe-0e6d-4699-bc97-768d73d57176" data-section-type="cta" data-section-name="&#1055;&#1088;&#1080;&#1079;&#1099;&#1074; &#1082; &#1076;&#1077;&#1081;&#1089;&#1090;&#1074;&#1080;&#1102; &mdash; &#1047;&#1072;&#1087;&#1091;&#1089;&#1082;" id="cta">
         <div className="dds-launch-dust" aria-hidden="true">

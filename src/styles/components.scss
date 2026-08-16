@@ -1,0 +1,422 @@
+.pricing, .testimonials, .scenarios, .integrations, .contact {
+  padding-inline: var(--container-padding-inline, 1.5rem);
+  padding: calc(32 / 14.4 * 1vw) calc(40 / 14.4 * 1vw) calc(128 / 14.4 * 1vw);
+  margin-inline: auto;
+  width: 100%;
+  font-family: var(--font-primary), "TT Commons Pro", sans-serif;
+}
+
+[class*="-header"] {
+  margin-bottom: 3rem;
+  font-family: var(--h2-font-family), var(--font-primary), sans-serif;
+  
+  [class*="-eyebrow"] {
+    font-family: var(--font-primary), sans-serif;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-secondary, #6b7280);
+    margin-bottom: 0.5rem;
+  }
+
+  [class*="-title"] {
+    font-size: var(--h2-font-size, clamp(2rem, 5vw, 3rem));
+    font-weight: var(--font-weight-medium, 500);
+    line-height: var(--h2-line-height, 1.1);
+    letter-spacing: var(--h2-letter-spacing, normal);
+    text-transform: var(--h2-text-transform, none);
+    margin-bottom: 1rem;
+    color: var(--text-primary, #000);
+  }
+
+  [class*="-subtitle"] {
+    font-size: clamp(1.125rem, 2vw, 1.25rem);
+    color: var(--text-secondary, #4b5563);
+    max-width: 700px;
+  }
+}
+
+// Pricing
+.dds-pricing {
+  &-toggle-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+  
+  &-toggle-label {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    &.is-active { color: var(--text-primary); font-weight: 600; }
+  }
+
+  &-discount {
+    background: #ecfdf5;
+    color: #059669;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+  }
+
+  &-toggle-btn {
+    width: 48px;
+    height: 24px;
+    border-radius: 12px;
+    background: #e5e7eb;
+    border: none;
+    position: relative;
+    cursor: pointer;
+    padding: 2px;
+    transition: background 0.3s;
+
+    &.is-yearly { background: var(--text-primary); }
+  }
+
+  &-toggle-cursor {
+    display: block;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    transform: translate(-50%);
+    transition: transform 0.3s;
+    .is-yearly & { transform: translate(calc(-50% + 24px)); }
+  }
+
+  &-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  &-card {
+    padding: 2.5rem;
+    border-radius: 20px;
+    border: 1px solid #d4d6ff;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+    }
+    &.is-popular {
+      border-color: transparent;
+      box-shadow: none;
+    }
+    &.is-popular:hover {
+      box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+    }
+    button.dds-pricing-cta {
+      position: relative;
+      z-index: 2;
+    }
+  }
+
+  &-brand-border {
+    position: absolute;
+    inset: 0;
+    border-radius: 24px;
+    padding: 2px;
+    background: linear-gradient(135deg, #ff6d3d 0%, #ff6ca7 52%, #bb6dff 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  &-badge {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    background: var(--text-primary);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    z-index: 2;
+  }
+
+  &-plan-name { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; position: relative; z-index: 2; }
+  &-plan-desc { font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 2rem; min-height: 3rem; position: relative; z-index: 2; }
+  
+  &-price-wrapper {
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    position: relative;
+    z-index: 2;
+  }
+  &-price { font-size: 3rem; font-weight: 700; }
+  &-currency { color: var(--text-secondary); }
+
+  &-features { list-style: none; padding: 0; margin: 0 0 2.5rem; flex-grow: 1; position: relative; z-index: 2; }
+  &-feature {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 0.9375rem;
+    &-check { color: #10b981; font-weight: bold; }
+  }
+}
+
+// Testimonials
+.dds-testimonials {
+  &-slider {
+    position: relative;
+    overflow: hidden;
+    //background: var(--foreground-primary, #fff); // todo
+    border-radius: 24px;
+    padding: 4rem 2rem 3rem;
+  }
+
+  &-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+  }
+
+  &-slide {
+    flex: 0 0 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-inline: clamp(1rem, 5vw, 4rem);
+  }
+
+  &-quote {
+    font-size: clamp(1.25rem, 3vw, 1.875rem);
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 2.5rem;
+    font-style: italic;
+  }
+
+  &-author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  &-name { display: block; font-weight: 700; font-size: 1.125rem; }
+  &-meta { display: block; font-size: 0.875rem; color: var(--text-secondary); }
+
+  &-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+
+  &-nav-btn {
+    background: transparent;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: opacity 0.2s;
+    padding: 0;
+    color: var(--text-primary);
+    &:hover { opacity: 0.7; }
+  }
+
+  &-dots { display: flex; gap: 8px; }
+  &-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #d1d5db;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    &.is-active { background: var(--text-primary); width: 24px; border-radius: 4px; }
+    transition: all 0.3s;
+  }
+}
+
+// Scenarios
+.dds-scenarios {
+  &-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  &-card {
+    padding: 2rem;
+    border-radius: 20px;
+    //background: white;
+    //border: none;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid #d4d6ff;
+  }
+
+  &-badge {
+    align-self: flex-start;
+    padding: 4px 10px;
+    background: #000;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+  }
+
+  &-card-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; min-height: 3.75rem; display: flex; align-items: flex-start; }
+  &-card-desc { font-size: 0.9375rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 2rem; flex-grow: 1; }
+
+  &-metric {
+    padding-top: 1rem;
+    border-top: 1px solid #d4d6ff;
+    min-height: 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    &-label { font-size: 0.75rem; text-transform: uppercase; color: var(--text-secondary); display: block; margin-bottom: 4px; }
+    &-value { font-weight: 700; color: #10b981; }
+  }
+}
+
+// Integrations
+.dds-integrations {
+  &-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+
+  &-card {
+    padding: 2rem;
+    border-radius: 20px;
+    //background: white;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    height: 100%;
+  }
+
+  &-card-icon {
+    width: 48px;
+    height: 48px;
+    padding-bottom: 20px;
+    margin-bottom: 1.5rem;
+    color: var(--text-primary);
+  }
+
+  &-card-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; }
+  &-card-desc { font-size: 0.9375rem; color: var(--text-secondary); line-height: 1.5; }
+}
+
+// Contact Form
+.dds-contact {
+  &-header {
+    @media (max-width: 767px) {
+      padding-inline: 1.5rem;
+    }
+  }
+
+  &-container {
+    max-width: 960px;
+    margin-inline: auto;
+    //background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 24px;
+    padding: clamp(1.5rem, 5vw, 3.5rem);
+    width: 100%;
+
+    @media (max-width: 767px) {
+      max-width: none;
+      border: none;
+      border-radius: 0;
+      padding-inline: 1.5rem;
+    }
+  }
+
+  &-form { display: flex; flex-direction: column; gap: 1.5rem; }
+  &-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  
+  @media (max-width: 767px) {
+    &-row { grid-template-columns: 1fr; }
+  }
+
+  &-field { display: flex; flex-direction: column; gap: 6px; }
+  &-label { font-size: 0.875rem; font-weight: 600; }
+  
+  &-input, &-select, &-textarea {
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    background: #fff;
+    font-family: inherit;
+    font-size: 1rem;
+    width: 100%;
+    &:focus { outline: none; border-color: var(--text-primary); ring: 2px rgba(0,0,0,0.05); }
+    &.is-error { border-color: #ef4444; }
+
+    @media (max-width: 767px) {
+      padding: 16px;
+    }
+  }
+
+  &-error { color: #ef4444; font-size: 0.75rem; }
+  &-submit {
+    margin-top: 1rem;
+    align-self: center;
+    background: #000;
+    color: #fff;
+
+    @media (max-width: 767px) {
+      //width: 100%;
+      padding-block: 0.875rem;
+      font-size: 1rem;
+    }
+  }
+
+  &-success {
+    text-align: center;
+    padding-block: 2rem;
+    &-icon {
+      width: 64px;
+      height: 64px;
+      background: #ecfdf5;
+      color: #10b981;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      margin: 0 auto 1.5rem;
+    }
+    &-title { font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; }
+    &-text { color: var(--text-secondary); margin-bottom: 2rem; }
+  }
+}
+
+// Mobile Adjustments
+@media (max-width: 767px) {
+  .pricing, .testimonials, .scenarios, .integrations {
+    padding-block: 3rem;
+  }
+  .contact {
+    padding-block: 3rem;
+    padding-inline: 0;
+  }
+}
